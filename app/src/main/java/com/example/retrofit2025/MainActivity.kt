@@ -36,7 +36,7 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
         text = "Hello $name!",
         modifier = modifier
     )
-}
+}s
 
 @Preview(showBackground = true)
 @Composable
@@ -45,3 +45,4 @@ fun GreetingPreview() {
         Greeting("Android")
     }
 }
+HELLOOOOOOWWW! :)
